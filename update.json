@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.3",
-  "minimum_version": "1.0.2",
+  "latest_version": "1.0.4",
+  "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/khalidbinwalidclinic-dev/khalid-clinic/releases/download/V1.0.3/khalid-clinic-1.0.3-android-arm64.apk",
-  "message": "يتوفر تحديث جديد لتطبيق العيادة، يرجى التحديث للاستفادة من أحدث الخدمات والتحسينات."
+  "download_url": "https://github.com/khalidbinwalidclinic-dev/khalid-clinic/releases/download/V1.0.4/khalid-clinic-1.0.4-android-arm64.apk",
+  "message": "يتضمن هذا الإصدار تحسينات وصيانة للتطبيق."
 }
