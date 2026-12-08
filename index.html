@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>تحميل تطبيق العيادة المجمعة خالد بن الوليد - بنغازي</title>
+<title>وزارة الصحة - العيادة المجمعة خالد بن الوليد - بنغازي</title>
 
-<meta name="description" content="تحميل تطبيق العيادة المجمعة خالد بن الوليد بمدينة بنغازي. جداول الأطباء والخدمات الطبية والأطباء الزائرون.">
+<meta name="description" content="تطبيق العيادة المجمعة خالد بن الوليد بمدينة بنغازي، ضمن وزارة الصحة بالحكومة الليبية. جداول الأطباء والخدمات الطبية والأطباء الزائرون.">
 
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#b83c42">
@@ -15,10 +15,10 @@
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_LY">
-<meta property="og:title" content="تحميل تطبيق العيادة المجمعة خالد بن الوليد - بنغازي">
-<meta property="og:description" content="تحميل تطبيق العيادة مجاناً والاطلاع على جداول الأطباء والخدمات الطبية والأطباء الزائرين.">
+<meta property="og:title" content="وزارة الصحة | العيادة المجمعة خالد بن الوليد">
+<meta property="og:description" content="تعرّف على تطبيق العيادة المجمعة خالد بن الوليد، وجداول الأطباء والخدمات الطبية والأطباء الزائرين.">
 <meta property="og:url" content="https://khalidbinwalidclinic-dev.github.io/khalid-clinic/">
-<meta property="og:site_name" content="العيادة المجمعة خالد بن الوليد">
+<meta property="og:site_name" content="وزارة الصحة - العيادة المجمعة خالد بن الوليد">
 
 <script type="application/ld+json">
 {
@@ -27,10 +27,10 @@
   "name": "تطبيق العيادة المجمعة خالد بن الوليد",
   "operatingSystem": "Android",
   "applicationCategory": "HealthApplication",
-  "softwareVersion": "1.0.0",
+  "softwareVersion": "1.0.4",
   "inLanguage": "ar",
   "url": "https://khalidbinwalidclinic-dev.github.io/khalid-clinic/",
-  "downloadUrl": "https://github.com/khalidbinwalidclinic-dev/khalid-clinic/releases/download/V1.0.2/khalid-clinic-1.0.2-android-arm64.apk",
+  "downloadUrl": "https://github.com/khalidbinwalidclinic-dev/khalid-clinic/releases/download/V1.0.4/khalid-clinic-1.0.4-android-arm64.apk",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -38,10 +38,12 @@
   }
 }
 </script>
+
 <style>
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   font-family: Tahoma, Arial, sans-serif;
@@ -49,19 +51,32 @@ body {
   color: #222;
   line-height: 1.8;
 }
+
 header {
   background: #b83c42;
   color: white;
-  padding: 40px 20px;
+  padding: 30px 20px 40px;
   text-align: center;
 }
-header h1 {
-  font-size: 25px;
-  margin: 10px 0;
+
+/* الهوية الحكومية */
+.government-brand {
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
 }
-header p {
-  margin: 0;
+
+.government-brand span {
+  font-size: 15px;
   opacity: 0.9;
+  letter-spacing: 1px;
+}
+
+.government-brand strong {
+  font-size: 21px;
+  font-weight: bold;
 }
 
 .clinic-logo {
@@ -74,11 +89,22 @@ header p {
   margin-bottom: 10px;
 }
 
+header h1 {
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
 main {
   max-width: 750px;
   margin: auto;
   padding: 20px;
 }
+
 .card {
   background: white;
   padding: 25px;
@@ -86,13 +112,16 @@ main {
   border-radius: 18px;
   box-shadow: 0 4px 18px #00000008;
 }
+
 .center {
   text-align: center;
 }
+
 h2 {
   color: #b83c42;
   font-size: 21px;
 }
+
 .download {
   display: block;
   background: #b83c42;
@@ -104,19 +133,23 @@ h2 {
   font-size: 18px;
   margin-top: 22px;
 }
+
 .download:hover {
   background: #982e35;
 }
+
 .info {
   font-size: 13px;
   color: #666;
   margin-top: 12px;
 }
+
 .features {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
+
 .feature {
   background: #fff5f5;
   border: 1px solid #f0dddd;
@@ -125,16 +158,28 @@ h2 {
   text-align: center;
   font-weight: bold;
 }
+
 .feature span {
   display: block;
   font-size: 30px;
   margin-bottom: 8px;
 }
+
 footer {
   text-align: center;
   padding: 25px 15px;
   color: #777;
   font-size: 13px;
+}
+
+@media (max-width: 400px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  .government-brand strong {
+    font-size: 19px;
+  }
 }
 </style>
 </head>
@@ -142,11 +187,19 @@ footer {
 <body>
 
 <header>
+
+  <div class="government-brand">
+    <span>الحكومة الليبية</span>
+    <strong>وزارة الصحة</strong>
+  </div>
+
   <img src="FB_IMG_1758318302484.jpg"
-     class="clinic-logo"
-     alt="شعار العيادة المجمعة خالد بن الوليد">
+       class="clinic-logo"
+       alt="شعار العيادة المجمعة خالد بن الوليد">
+
   <h1>العيادة المجمعة خالد بن الوليد</h1>
   <p>مدينة بنغازي - ليبيا</p>
+
 </header>
 
 <main>
@@ -161,13 +214,13 @@ footer {
   </p>
 
   <a class="download" href="https://github.com/khalidbinwalidclinic-dev/khalid-clinic/releases/download/V1.0.4/khalid-clinic-1.0.4-android-arm64.apk">
-  ↓ تحميل التطبيق للأندرويد
+    ↓ تحميل التطبيق للأندرويد
   </a>
 
   <div class="info">
-  الإصدار 1.0.4 | الحجم 19.2 MB
-  <br>
-  Android ARM64 - مجاني بالكامل
+    الإصدار 1.0.4 | الحجم 19.2 MB
+    <br>
+    Android ARM64 - مجاني بالكامل
   </div>
 </section>
 
@@ -199,6 +252,7 @@ footer {
 
 <section class="card">
   <h2>طريقة تثبيت التطبيق</h2>
+
   <ol>
     <li>اضغط على زر تحميل التطبيق.</li>
     <li>انتظر حتى يكتمل التحميل.</li>
@@ -214,11 +268,13 @@ footer {
 
 <section class="card">
   <h2>عن التطبيق</h2>
+
   <p>
     تطبيق خدمي مجاني لا يتطلب إنشاء حساب
     أو تسجيل الدخول، ولا يتضمن ملفات المرضى
     أو خدمات الدفع الإلكتروني.
   </p>
+
   <p>
     يرجى مراجعة الاستعلامات بالعيادة
     لمعرفة المواعيد وإجراءات الحجز.
@@ -228,6 +284,8 @@ footer {
 </main>
 
 <footer>
+  وزارة الصحة - الحكومة الليبية
+  <br>
   العيادة المجمعة خالد بن الوليد
   <br>
   جميع الحقوق محفوظة © 2026
