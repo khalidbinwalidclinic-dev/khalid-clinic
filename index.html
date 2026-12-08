@@ -7,16 +7,17 @@
 
 <title>وزارة الصحة - الحكومة الليبية | العيادة المجمعة خالد بن الوليد - بنغازي</title>
 
-<meta name="description" content="تحميل تطبيق العيادة المجمعة خالد بن الوليد بمدينة بنغازي. جداول الأطباء والخدمات الطبية والأطباء الزائرون.">
+<meta name="description" content="تطبيق العيادة المجمعة خالد بن الوليد بمدينة بنغازي. جداول الأطباء والخدمات الطبية والأطباء الزائرون.">
 
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#b83c42">
+
 <link rel="canonical" href="https://khalidbinwalidclinic-dev.github.io/khalid-clinic/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_LY">
 <meta property="og:title" content="وزارة الصحة | العيادة المجمعة خالد بن الوليد">
-<meta property="og:description" content="تعرّف على تطبيق العيادة وجداول الأطباء والخدمات الطبية والأطباء الزائرين.">
+<meta property="og:description" content="جداول الأطباء والخدمات الطبية والأطباء الزائرون في العيادة المجمعة خالد بن الوليد.">
 <meta property="og:url" content="https://khalidbinwalidclinic-dev.github.io/khalid-clinic/">
 <meta property="og:site_name" content="العيادة المجمعة خالد بن الوليد">
 
@@ -53,36 +54,36 @@ body {
 }
 
 header {
-  background: linear-gradient(145deg, #a93239 0%, #b83c42 58%, #c95156 100%);
+  background: linear-gradient(145deg, #a93239, #b83c42, #c95156);
   color: white;
-  padding: 30px 20px 40px;
+  padding: 32px 20px 40px;
   text-align: center;
 }
 
 /* شعار وزارة الصحة */
 .ministry-logo {
   display: block;
-  width: 150px;
-  height: 150px;
-  object-fit: cover;
-  margin: 0 auto 10px;
+  width: 155px;
+  height: 155px;
+  object-fit: contain;
+  margin: 0 auto 12px;
   border: 3px solid white;
-  border-radius: 18px;
+  border-radius: 50%;
   background: #063e56;
-  box-shadow: 0 8px 24px #50111635;
+  box-shadow: 0 7px 22px #00000025;
 }
 
 .ministry-caption {
-  margin: 0 0 20px;
-  font-size: 16px;
+  margin: 0 0 18px;
+  font-size: 17px;
   font-weight: bold;
 }
 
 .header-divider {
   width: 75px;
-  height: 1px;
+  height: 2px;
   margin: 0 auto 20px;
-  background: #ffffff80;
+  background: #ffffff90;
 }
 
 /* شعار العيادة */
@@ -182,12 +183,12 @@ footer {
 
 @media (max-width: 400px) {
   header {
-    padding-top: 24px;
+    padding-top: 25px;
   }
 
   .ministry-logo {
-    width: 132px;
-    height: 132px;
+    width: 135px;
+    height: 135px;
   }
 
   header h1 {
@@ -209,8 +210,9 @@ footer {
 
 <header>
 
+  <!-- شعار وزارة الصحة الجديد -->
   <img
-    src="ministry-logo.jpg"
+    src="ministry-logo.png"
     class="ministry-logo"
     alt="شعار وزارة الصحة بالحكومة الليبية">
 
@@ -220,6 +222,7 @@ footer {
 
   <div class="header-divider"></div>
 
+  <!-- شعار العيادة الأصلي -->
   <img
     src="FB_IMG_1758318302484.jpg"
     class="clinic-logo"
@@ -233,15 +236,20 @@ footer {
 <main>
 
 <section class="card center">
+
   <h2>خدمات العيادة بين يديك</h2>
 
   <p>
-    تطبيق إلكتروني يتيح للمواطن الاطلاع على جداول الأطباء
-    والخدمات الطبية ومواعيد الأطباء الزائرين بكل سهولة.
+    تطبيق إلكتروني يتيح للمواطن الاطلاع
+    على جداول الأطباء والخدمات الطبية
+    ومواعيد الأطباء الزائرين بكل سهولة.
   </p>
 
-  <a class="download" href="https://github.com/khalidbinwalidclinic-dev/khalid-clinic/releases/download/V1.0.4/khalid-clinic-1.0.4-android-arm64.apk">
+  <a class="download"
+     href="https://github.com/khalidbinwalidclinic-dev/khalid-clinic/releases/download/V1.0.4/khalid-clinic-1.0.4-android-arm64.apk">
+
     ↓ تحميل التطبيق للأندرويد
+
   </a>
 
   <div class="info">
@@ -249,12 +257,15 @@ footer {
     <br>
     Android ARM64 - مجاني بالكامل
   </div>
+
 </section>
 
 <section class="card">
+
   <h2 class="center">مميزات التطبيق</h2>
 
   <div class="features">
+
     <div class="feature">
       <span>📅</span>
       جداول الأطباء
@@ -274,41 +285,50 @@ footer {
       <span>📍</span>
       موقع العيادة
     </div>
+
   </div>
+
 </section>
 
 <section class="card">
+
   <h2>طريقة تثبيت التطبيق</h2>
 
   <ol>
     <li>اضغط على زر تحميل التطبيق.</li>
     <li>انتظر حتى يكتمل التحميل.</li>
     <li>افتح ملف APK الذي تم تنزيله.</li>
-    <li>إذا طلب الهاتف السماح بالتثبيت من هذا المصدر، فتحقق من مصدر الملف ثم اسمح بالتثبيت.</li>
+    <li>إذا طلب الهاتف السماح بالتثبيت من هذا المصدر، تحقق من مصدر الملف ثم اسمح بالتثبيت.</li>
     <li>اضغط على تثبيت ثم افتح التطبيق.</li>
   </ol>
 
   <p class="info">
     قد لا يدعم التطبيق بعض أجهزة الأندرويد القديمة.
   </p>
+
 </section>
 
 <section class="card">
+
   <h2>عن التطبيق</h2>
 
   <p>
-    تطبيق خدمي مجاني لا يتطلب إنشاء حساب أو تسجيل الدخول،
-    ولا يتضمن ملفات المرضى أو خدمات الدفع الإلكتروني.
+    تطبيق خدمي مجاني لا يتطلب إنشاء حساب
+    أو تسجيل الدخول، ولا يتضمن ملفات المرضى
+    أو خدمات الدفع الإلكتروني.
   </p>
 
   <p>
-    يرجى مراجعة الاستعلامات بالعيادة لمعرفة المواعيد وإجراءات الحجز.
+    يرجى مراجعة الاستعلامات بالعيادة
+    لمعرفة المواعيد وإجراءات الحجز.
   </p>
+
 </section>
 
 </main>
 
 <footer>
+
   وزارة الصحة - الحكومة الليبية
   <br>
   العيادة المجمعة خالد بن الوليد
@@ -316,8 +336,9 @@ footer {
   جميع الحقوق محفوظة © 2026
   <br>
   تطوير المهندس حامد الحوتي
+
 </footer>
 
 </body>
-  </html>
-  
+      </html>
+      
